@@ -50,7 +50,7 @@ export function SocketProvider({ children }) {
 
     const sock = io(SOCKET_URL, {
       auth: { token },
-      path: import.meta.env.PROD ? '/api/socket-io/socket.io' : '/socket.io',
+      path: '/socket.io',
       transports: import.meta.env.PROD ? ['websocket'] : ['websocket', 'polling']
     });
 
